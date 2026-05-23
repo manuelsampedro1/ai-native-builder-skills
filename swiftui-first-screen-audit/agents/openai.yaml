@@ -1,0 +1,4 @@
+interface:
+  display_name: "SwiftUI First Screen Audit"
+  short_description: "Audit iOS first screens for native product taste"
+  default_prompt: "Use $swiftui-first-screen-audit to review this SwiftUI first screen for native feel and conversion."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Agent Readiness Audit"
+  short_description: "Audit repos before delegating to coding agents"
+  default_prompt: "Use $repo-agent-readiness-audit to check whether this repo is ready for AI coding agent work."

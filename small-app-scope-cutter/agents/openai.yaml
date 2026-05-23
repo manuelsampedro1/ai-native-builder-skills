@@ -1,0 +1,4 @@
+interface:
+  display_name: "Small App Scope Cutter"
+  short_description: "Cut messy app ideas into shippable MVPs"
+  default_prompt: "Use $small-app-scope-cutter to turn this rough app idea into a sharp MVP scope."

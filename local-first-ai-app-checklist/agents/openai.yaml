@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local First AI App Checklist"
+  short_description: "Decide when tiny AI apps need a backend"
+  default_prompt: "Use $local-first-ai-app-checklist to decide whether this AI app should stay local-first."

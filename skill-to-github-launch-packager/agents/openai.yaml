@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill To GitHub Launch Packager"
+  short_description: "Package agent skills into public GitHub launches"
+  default_prompt: "Use $skill-to-github-launch-packager to turn this local skill into a public GitHub-ready launch package."

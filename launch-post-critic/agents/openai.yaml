@@ -1,0 +1,4 @@
+interface:
+  display_name: "Launch Post Critic"
+  short_description: "Score launch posts for useful X distribution"
+  default_prompt: "Use $launch-post-critic to improve this X launch post before I publish it."
